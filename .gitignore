@@ -1,0 +1,10 @@
+# User-specific data
+.git_mode
+.git_daily_stats
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
